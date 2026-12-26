@@ -17,7 +17,3 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de aplicaç
 ## 🌱 Atualmente estudando
 
 **Java · Spring Boot · Spring Security · PostgreSQL · Docker · Flutter · Testes**
-
-## 📫 Contato
-
-[LinkedIn](www.linkedin.com/in/caiodalnegro) · [GitHub](https://github.com/CaioDalNegro) · [Email](mailto:caiodalnegro@gmail.com)
